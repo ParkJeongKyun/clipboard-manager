@@ -138,6 +138,7 @@ SIGN_IDENTITY="Apple Development: Your Name (XXXXXXXXXX)" make install
 
 ```sh
 make release VERSION=2.1.0
+make release VERSION=2.1.0 RETAG=1   # re-release the same version (moves the tag, recreates the GitHub Release)
 ```
 
 Bumps the version in `Resources/Info.plist`, runs tests, commits, tags `v2.1.0`, and (after confirmation) pushes.

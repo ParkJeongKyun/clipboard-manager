@@ -29,8 +29,8 @@ screenshots: ## README 스크린샷 다시 생성 (docs/images)
 dist: ## 배포 파일 생성: universal zip, dmg, SHA256SUMS (build/)
 	Scripts/bundle.sh --universal --dist
 
-release: ## 새 버전 릴리즈: make release VERSION=1.2.3
-	Scripts/release.sh $(VERSION)
+release: ## 새 버전 릴리즈: make release VERSION=1.2.3 (같은 버전 덮어쓰기는 RETAG=1)
+	RETAG=$(RETAG) Scripts/release.sh $(VERSION)
 
 clean: ## 빌드 산출물 삭제
 	rm -rf .build build

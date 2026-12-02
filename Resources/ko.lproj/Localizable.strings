@@ -5,9 +5,9 @@
 "Open Quick Picker" = "빠른 선택창 열기";
 "Show History…" = "기록 창 열기…";
 "Pause Recording" = "기록 일시정지";
-"Quit Clipboard Manager" = "클립보드 관리자 종료";
-"Clipboard Manager" = "클립보드 관리자";
-"Clipboard Manager (Paused)" = "클립보드 관리자 (일시정지됨)";
+"Quit Clipboard Manager" = "클립보드 매니저 종료";
+"Clipboard Manager" = "클립보드 매니저";
+"Clipboard Manager (Paused)" = "클립보드 매니저 (일시정지됨)";
 
 /* 설정 */
 "Language" = "언어";
